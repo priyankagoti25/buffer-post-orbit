@@ -44,9 +44,14 @@ export default function Home() {
             </p>
             <div className="mt-8 max-w-xs">
               <ContinueButton className="w-full px-6 py-3.5 text-base" />
-              {/* <p className="mt-3 text-xs leading-5 text-forest-800">
-                You sign in on Buffer. We never see your Buffer password.
-              </p> */}
+              <p className="mt-3 text-center text-sm leading-5 text-gray-900">
+                Don't have buffer account?{" "}
+                <span className="text-green-700 font-semibold">
+                  <a href="https://buffer.com/" target="_blank">
+                    Create here
+                  </a>
+                </span>
+              </p>
             </div>
           </div>
           <div className="grid place-items-center bg-mist-300 p-8 md:col-span-2">
